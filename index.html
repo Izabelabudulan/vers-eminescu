@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vers aleatoriu – Mihai Eminescu</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      text-align: center;
+      margin-top: 70px;
+      background-color: #f7f5f0;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    p {
+      font-size: 26px;
+      margin: 40px;
+      min-height: 90px;
+    }
+    .autor {
+      font-size: 16px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Un vers pentru tine</h1>
+  <p id="vers"></p>
+  <div class="autor">— Mihai Eminescu</div>
+
+  <script>
+    const versuri = [
+      "Lacul codrilor albastru",
+      "Pe lângă plopii fără soț",
+      "O, rămâi, rămâi la mine",
+      "Dintre sute de catarge",
+      "Și dacă ramuri bat în geam",
+      "Somnoroase păsărele",
+      "Mai am un singur dor",
+      "Ce e amorul?",
+      "Trăind în cercul vostru strâmt",
+      "Copii eram noi amândoi",
+      "De-or trece anii cum trecură",
+      "Vreme trece, vreme vine",
+      "Nu credeam să-nvăț a muri vreodată",
+      "La steaua care-a răsărit",
+      "Floare-albastră! Floare-albastră!",
+      "Cu mâine zilele-ți adaogi",
+      "Când amintirile-n trecut",
+      "Și te-ai dus, dulce minune",
+      "Pe când nu era moarte",
+      "Din noaptea amintirii",
+      "Rămâi cu bine, dulce vis",
+      "Sub raza ochiului senin",
+      "Părea că printre nouri s-a fost deschis",
+      "Iar te-ai cufundat în stele",
+      "Și sufletu-mi arde-n iubire",
+      "Din chaos, Doamne, am apărut",
+      "Căci toți se nasc spre a muri"
+    ];
+
+    const index = Math.floor(Math.random() * versuri.length);
+    document.getElementById("vers").innerText = versuri[index];
+  </script>
+
+</body>
+</html>
